@@ -18,7 +18,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         <div className="h-2" />
       )}
       <div className="p-5">
-        <div className="flex items-center justify-between gap-3">
+        <div className="flex items-baseline justify-between gap-3">
           <h3 className="min-w-0 text-base sm:text-lg font-semibold tracking-tight">{title}</h3>
           {role ? (
             <span
