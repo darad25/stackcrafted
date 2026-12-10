@@ -19,9 +19,14 @@ export default function ProjectCard({ project }: { project: Project }) {
       )}
       <div className="p-5">
         <div className="flex items-center justify-between gap-3">
-          <h3 className="text-base sm:text-lg font-semibold tracking-tight">{title}</h3>
+          <h3 className="min-w-0 text-base sm:text-lg font-semibold tracking-tight">{title}</h3>
           {role ? (
-            <span className="text-[10px] uppercase tracking-widest rounded-full border border-white/15 px-2 py-0.5 text-white/70">
+            <span
+              className={`text-[10px] uppercase tracking-widest rounded-full border border-white/15 px-2 py-0.5 text-white/70 ${
+                // Keep concise roles like "Machine Learning" on one line without squishing the title on very long roles
+                role.length <= 25 ? "whitespace-nowrap shrink-0" : ""
+              }`}
+            >
               {role}
             </span>
           ) : null}
