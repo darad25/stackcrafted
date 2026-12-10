@@ -2,6 +2,23 @@ import type { Project } from "@/types/project";
 
 export const projects: Project[] = [
   {
+    slug: "char-gpt-pytorch",
+    title: "Character Level GPT from Scratch",
+    description:
+      "Built a character level Transformer language model from scratch in PyTorch, progressing from a bigram baseline with single head self attention to a multi-head GPT architecture trained on Tiny Shakespeare.",
+    role: "Machine Learning",
+    tags: ["Python", "PyTorch", "Transformers", "NLP"],
+    links: [
+      { label: "Code", href: "https://github.com/darad25/char-gpt-pytorch" },
+    ],
+    period: { year: "2026" },
+    highlights: [
+      "Implemented character level tokenization, batch sampling and periodic train/validation loss evaluation on a 90/10 dataset split.",
+      "Built causal self attention, multi-head attention, feed-forward layers, residual Transformer blocks with LayerNorm and dropout, and custom weight initialization in PyTorch.",
+      "Trained both a single head bigram baseline (bigram.py) and a 6 layer, 6 head Transformer (gpt.py) with AdamW and generated text autoregressively.",
+    ],
+  },
+  {
     slug: "Steezely – AI Virtual Try-On App",
     title: "Steezely – AI Virtual Try-On App",
     description:
